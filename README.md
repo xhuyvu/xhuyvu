@@ -1,11 +1,12 @@
-# ~/xhuyvu
-
+# xhuyvu
 > Learning by building.
 
-- 🐧 Linux user.
+- 🐧 Linux enthusiast.
 - 📖 Lifelong learner.
 - ✨ Keep it simple.
 
-```bash
-$echo "I use Windows btw."
+```console
+$ alias windows='echo "I use Windows btw."'
+$ windows
+I use Windows btw.
 ```
