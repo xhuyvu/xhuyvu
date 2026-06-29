@@ -1,11 +1,11 @@
-# xhuyvu
+# ~/xhuyvu
 
-> Keep it simple.
+> Learning by building.
 
-- 👋 Hi, I'm Xhuyvu.
 - 🐧 Linux user.
-- 🌱 Always learning, always building.
+- 📖 Lifelong learner.
+- ✨ Keep it simple.
+
 ```bash
-$cat
-I use Windows btw.
+$echo "I use Windows btw."
 ```
